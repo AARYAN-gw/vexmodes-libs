@@ -1,0 +1,23 @@
+{
+    "version":  "1.0",
+    "files":  [
+                  {
+                      "name":  "libinjectEmulator.so",
+                      "sha256":  "15632d70fcce591f5340e7afb4cb80b336bdee484f5eb9d68186a85152309594",
+                      "size":  495928,
+                      "url":  "libinjectEmulator.so"
+                  },
+                  {
+                      "name":  "libamithcore.so",
+                      "sha256":  "7a51028ea4fbc90505c0689d6023532e9b5171f81aa21f2bd2df22b197db5f0f",
+                      "size":  1961028,
+                      "url":  "libamithcore.so"
+                  },
+                  {
+                      "name":  "libamithnew.so",
+                      "sha256":  "9451b7c74e0d2b2b7d7e5bc187f0483f7acf264ff7d0a37f37fb4949d2f19a11",
+                      "size":  435992,
+                      "url":  "libamithnew.so"
+                  }
+              ]
+}
