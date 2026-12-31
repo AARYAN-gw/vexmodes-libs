@@ -1,5 +1,5 @@
 {
-    "version":  "1.1",
+    "version":  "1.2",
     "files":  [
                   {
                       "name":  "libinjectEmulator.so",
@@ -9,8 +9,8 @@
                   },
                   {
                       "name":  "libamithcore.so",
-                      "sha256":  "34ebf5abfaf936eec37d43254ccd8dfa520084948d183838b2199a7e2b5c6d35",
-                      "size":  1965124,
+                      "sha256":  "830a22c95185f71a9ec8de9b3c08a729b5058f13fc58251a52f69bf8ba59eca3",
+                      "size":  1993796,
                       "url":  "libamithcore.so"
                   },
                   {
